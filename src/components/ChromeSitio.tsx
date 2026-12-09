@@ -22,7 +22,7 @@ import { SmoothScroll } from './motion/SmoothScroll';
 import { SiteCursor } from './SiteCursor';
 
 /** Prefijos de ruta que se sirven sin el marco del sitio. */
-const RUTAS_SIN_CHROME = ['/palma', '/tarjeta', '/directorio', '/porteria-guaicaramo'];
+const RUTAS_SIN_CHROME = ['/palma', '/tarjeta', '/directorio', '/porteria-guaicaramo', '/encuesta-auxilios'];
 
 export default function ChromeSitio({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() ?? '';
